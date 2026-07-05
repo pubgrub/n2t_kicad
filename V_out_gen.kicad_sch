@@ -1402,7 +1402,7 @@
 		)
 		(uuid "ea9b297e-8283-4347-9ebe-45b394ac0771")
 	)
-	(label "A_REG_14"
+	(label "A_REG14"
 		(at 66.04 74.93 0)
 		(effects
 			(font
@@ -1412,7 +1412,7 @@
 		)
 		(uuid "21c4ccea-bbb5-42ea-9518-8a46e544a6c5")
 	)
-	(label "A_REG_13"
+	(label "A_REG13"
 		(at 66.04 72.39 0)
 		(effects
 			(font
@@ -1422,7 +1422,7 @@
 		)
 		(uuid "26a394be-9cd3-4e33-b943-0d177cc0faf1")
 	)
-	(label "A_REG_10"
+	(label "A_REG10"
 		(at 66.04 64.77 0)
 		(effects
 			(font
@@ -1432,7 +1432,7 @@
 		)
 		(uuid "51712299-b1bc-4110-a812-4ec8e634cdef")
 	)
-	(label "A_REG_12"
+	(label "A_REG12"
 		(at 66.04 69.85 0)
 		(effects
 			(font
@@ -1452,7 +1452,7 @@
 		)
 		(uuid "89ded0fe-13f5-4d5a-b439-5cb4d425190e")
 	)
-	(label "A_REG_11"
+	(label "A_REG11"
 		(at 66.04 67.31 0)
 		(effects
 			(font
@@ -1462,7 +1462,7 @@
 		)
 		(uuid "b2fc0d9d-582e-41b4-b04f-8f43f15926d1")
 	)
-	(label "A_REG_9"
+	(label "A_REG9"
 		(at 66.04 62.23 0)
 		(effects
 			(font
@@ -1472,7 +1472,7 @@
 		)
 		(uuid "cb305b7e-07a8-436a-aeb5-5a05a5861a9a")
 	)
-	(label "INSTR_3"
+	(label "INSTR3"
 		(at 66.04 77.47 0)
 		(effects
 			(font

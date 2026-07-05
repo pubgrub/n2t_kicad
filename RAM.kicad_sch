@@ -1427,7 +1427,7 @@
 		(uuid "3ea709a6-0bce-426e-819d-ccaa1579eebd")
 	)
 	(bus_entry
-		(at 88.9 20.32)
+		(at 88.9 22.86)
 		(size 2.54 2.54)
 		(stroke
 			(width 0)
@@ -1598,7 +1598,7 @@
 		(uuid "b6ed36e9-1b25-47b7-a443-66d0a27c6197")
 	)
 	(bus_entry
-		(at 88.9 17.78)
+		(at 88.9 20.32)
 		(size 2.54 2.54)
 		(stroke
 			(width 0)
@@ -1634,7 +1634,7 @@
 		(uuid "c3e073c7-8604-41c3-8614-464b35ce8401")
 	)
 	(bus_entry
-		(at 88.9 25.4)
+		(at 88.9 27.94)
 		(size 2.54 2.54)
 		(stroke
 			(width 0)
@@ -1679,7 +1679,7 @@
 		(uuid "e1e3a1fe-6621-4073-9e73-4ebbfe1a2e7d")
 	)
 	(bus_entry
-		(at 88.9 22.86)
+		(at 88.9 25.4)
 		(size 2.54 2.54)
 		(stroke
 			(width 0)
@@ -1763,6 +1763,16 @@
 	)
 	(wire
 		(pts
+			(xy 91.44 25.4) (xy 92.71 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01786bb8-9632-4a1e-9707-d88c89112c00")
+	)
+	(wire
+		(pts
 			(xy 137.16 34.29) (xy 152.4 34.29)
 		)
 		(stroke
@@ -1780,16 +1790,6 @@
 			(type default)
 		)
 		(uuid "06a1d327-2ab7-49d8-acd5-47f388c2671f")
-	)
-	(wire
-		(pts
-			(xy 91.44 27.94) (xy 102.87 27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "070c31bd-b51c-4073-8787-615a75e0e44b")
 	)
 	(wire
 		(pts
@@ -1970,16 +1970,6 @@
 			(type default)
 		)
 		(uuid "2daff090-ca69-4a5f-b7a7-34c77cb192dc")
-	)
-	(wire
-		(pts
-			(xy 91.44 20.32) (xy 102.87 20.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2e3f304f-fd4d-420e-87bd-ef65c11e8e6f")
 	)
 	(wire
 		(pts
@@ -2523,16 +2513,6 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 25.4) (xy 102.87 25.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6f8a5bdd-742c-41bd-8137-62b2488d28e3")
-	)
-	(wire
-		(pts
 			(xy 212.09 52.07) (xy 227.33 52.07)
 		)
 		(stroke
@@ -2590,16 +2570,6 @@
 			(type default)
 		)
 		(uuid "7b8ed839-4d41-4baa-b0d3-780e3265923a")
-	)
-	(bus
-		(pts
-			(xy 102.87 17.78) (xy 88.9 17.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7ce19c9c-fa0d-4305-9745-14b24f0bf037")
 	)
 	(wire
 		(pts
@@ -2683,7 +2653,7 @@
 	)
 	(bus
 		(pts
-			(xy 102.87 15.24) (xy 102.87 17.78)
+			(xy 102.87 15.24) (xy 102.87 20.32)
 		)
 		(stroke
 			(width 0)
@@ -2733,6 +2703,16 @@
 	)
 	(wire
 		(pts
+			(xy 91.44 27.94) (xy 92.71 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d773867-7cc0-4545-8589-5ad93d0b694e")
+	)
+	(wire
+		(pts
 			(xy 212.09 41.91) (xy 227.33 41.91)
 		)
 		(stroke
@@ -2770,6 +2750,16 @@
 			(type default)
 		)
 		(uuid "9061f74f-3cf5-4ff0-96ea-e2adec31e01b")
+	)
+	(wire
+		(pts
+			(xy 91.44 30.48) (xy 92.71 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "930ed64b-b15e-49e9-a374-607cced45042")
 	)
 	(bus
 		(pts
@@ -2923,7 +2913,7 @@
 	)
 	(bus
 		(pts
-			(xy 88.9 17.78) (xy 88.9 22.86)
+			(xy 88.9 20.32) (xy 88.9 25.4)
 		)
 		(stroke
 			(width 0)
@@ -2940,6 +2930,16 @@
 			(type default)
 		)
 		(uuid "afbcb763-2b29-4f3f-88fc-00a6eedf2797")
+	)
+	(wire
+		(pts
+			(xy 91.44 22.86) (xy 92.71 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b06f32ae-9f52-4723-a5c8-4b275d465985")
 	)
 	(bus
 		(pts
@@ -3003,7 +3003,7 @@
 	)
 	(bus
 		(pts
-			(xy 88.9 22.86) (xy 88.9 25.4)
+			(xy 88.9 25.4) (xy 88.9 27.94)
 		)
 		(stroke
 			(width 0)
@@ -3293,16 +3293,6 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 22.86) (xy 102.87 22.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f0dbe031-22c5-42e1-877d-39d10d429de5")
-	)
-	(wire
-		(pts
 			(xy 63.5 25.4) (xy 78.74 25.4)
 		)
 		(stroke
@@ -3330,6 +3320,16 @@
 			(type default)
 		)
 		(uuid "f4a0b826-fc09-439d-aff3-b8f723b63b6e")
+	)
+	(bus
+		(pts
+			(xy 88.9 20.32) (xy 102.87 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4eb1862-765e-4286-b9f1-8fbde35f9be6")
 	)
 	(wire
 		(pts
@@ -3371,7 +3371,7 @@
 		)
 		(uuid "fcf23fde-d1bf-4a93-a7ab-ba0fe5a65394")
 	)
-	(label "RAM_ADDR_11"
+	(label "RAM_ADDR11"
 		(at 137.16 57.15 0)
 		(effects
 			(font
@@ -3381,7 +3381,7 @@
 		)
 		(uuid "0133d8ff-68ab-48b4-a1cd-25f36023553e")
 	)
-	(label "A_REG_10"
+	(label "A_REG10"
 		(at 55.88 45.72 180)
 		(effects
 			(font
@@ -3391,7 +3391,7 @@
 		)
 		(uuid "0231d674-48f2-4351-be66-238347690c4e")
 	)
-	(label "RAM_DATA_13"
+	(label "RAM_DATA13"
 		(at 78.74 53.34 180)
 		(effects
 			(font
@@ -3401,7 +3401,7 @@
 		)
 		(uuid "03175821-ff61-4f4c-83a7-b4ab9bf29d2f")
 	)
-	(label "RAM_ADDR_7"
+	(label "RAM_ADDR7"
 		(at 137.16 46.99 0)
 		(effects
 			(font
@@ -3411,7 +3411,7 @@
 		)
 		(uuid "07a207b9-0348-405a-8d50-71d172106398")
 	)
-	(label "DISP_ADDR_14"
+	(label "DISP_ADDR14"
 		(at 213.36 121.92 0)
 		(effects
 			(font
@@ -3421,7 +3421,7 @@
 		)
 		(uuid "09d61ebe-9b15-42fc-837c-1cab1c0efaa3")
 	)
-	(label "RAM_ADDR_10"
+	(label "RAM_ADDR10"
 		(at 137.16 54.61 0)
 		(effects
 			(font
@@ -3432,7 +3432,7 @@
 		(uuid "0a35c0dd-9577-4af2-89ca-3449e3141fd4")
 	)
 	(label "RAM_OE"
-		(at 95.25 22.86 0)
+		(at 92.71 25.4 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3441,7 +3441,7 @@
 		)
 		(uuid "0a9e1442-a70c-4824-aa9d-fa5bd9d20b47")
 	)
-	(label "RAM_ADDR_12"
+	(label "RAM_ADDR12"
 		(at 265.43 104.14 180)
 		(effects
 			(font
@@ -3451,7 +3451,7 @@
 		)
 		(uuid "12035b68-bd69-47c3-bdb4-19d5984b9521")
 	)
-	(label "RAM_DATA_12"
+	(label "RAM_DATA12"
 		(at 265.43 39.37 180)
 		(effects
 			(font
@@ -3461,7 +3461,7 @@
 		)
 		(uuid "17709273-b395-4cf5-9fdd-ba9592fb7d14")
 	)
-	(label "DISP_ADDR_8"
+	(label "DISP_ADDR8"
 		(at 33.02 40.64 180)
 		(effects
 			(font
@@ -3471,7 +3471,7 @@
 		)
 		(uuid "189223bd-fb94-4d2c-ac7b-2b6d31bcdf54")
 	)
-	(label "RAM_DATA_2"
+	(label "RAM_DATA2"
 		(at 78.74 25.4 180)
 		(effects
 			(font
@@ -3481,7 +3481,7 @@
 		)
 		(uuid "1a2072f2-55e1-4117-b3e3-61e8faaa0a44")
 	)
-	(label "RAM_DATA_11"
+	(label "RAM_DATA11"
 		(at 78.74 48.26 180)
 		(effects
 			(font
@@ -3491,7 +3491,7 @@
 		)
 		(uuid "1f0c54e8-229e-4e92-ad6a-1416f618856a")
 	)
-	(label "DISP_ADDR_12"
+	(label "DISP_ADDR12"
 		(at 33.02 50.8 180)
 		(effects
 			(font
@@ -3501,7 +3501,7 @@
 		)
 		(uuid "1f42dcfd-9c08-4c1c-b2da-eb61cc902215")
 	)
-	(label "DISP_ADDR_2"
+	(label "DISP_ADDR2"
 		(at 33.02 121.92 0)
 		(effects
 			(font
@@ -3511,7 +3511,7 @@
 		)
 		(uuid "23e77b41-e232-49f1-9f1c-b957af97a25b")
 	)
-	(label "DISP_ADDR_13"
+	(label "DISP_ADDR13"
 		(at 213.36 114.3 0)
 		(effects
 			(font
@@ -3521,7 +3521,7 @@
 		)
 		(uuid "25c98c65-d0af-467a-8b01-f564df5582d0")
 	)
-	(label "DISP_ADDR_4"
+	(label "DISP_ADDR4"
 		(at 33.02 30.48 180)
 		(effects
 			(font
@@ -3531,7 +3531,7 @@
 		)
 		(uuid "271feae6-90b8-4978-9f0d-6f7bdaa6572d")
 	)
-	(label "RAM_DATA_4"
+	(label "RAM_DATA4"
 		(at 190.5 39.37 180)
 		(effects
 			(font
@@ -3541,7 +3541,7 @@
 		)
 		(uuid "272c7dc8-4524-444f-9130-84d8ea437d28")
 	)
-	(label "DISP_ADDR_10"
+	(label "DISP_ADDR10"
 		(at 153.67 121.92 0)
 		(effects
 			(font
@@ -3551,7 +3551,7 @@
 		)
 		(uuid "2d6dda7e-5b72-40de-ab03-24298e794f36")
 	)
-	(label "RAM_DATA_5"
+	(label "RAM_DATA5"
 		(at 190.5 41.91 180)
 		(effects
 			(font
@@ -3561,7 +3561,7 @@
 		)
 		(uuid "30e4bc75-6103-4fc7-8e87-990c591dcc81")
 	)
-	(label "RAM_DATA_6"
+	(label "RAM_DATA6"
 		(at 190.5 44.45 180)
 		(effects
 			(font
@@ -3571,7 +3571,7 @@
 		)
 		(uuid "313408da-6582-41d2-aec6-ddddfcfbbf72")
 	)
-	(label "DISP_ADDR_12"
+	(label "DISP_ADDR12"
 		(at 213.36 106.68 0)
 		(effects
 			(font
@@ -3581,7 +3581,7 @@
 		)
 		(uuid "33296c7b-2c02-4ee4-a94b-d92203c76a68")
 	)
-	(label "RAM_ADDR_14"
+	(label "RAM_ADDR14"
 		(at 212.09 64.77 0)
 		(effects
 			(font
@@ -3591,7 +3591,7 @@
 		)
 		(uuid "35867928-f86d-4593-8fd3-b32e4fb3c6a4")
 	)
-	(label "A_REG_14"
+	(label "A_REG14"
 		(at 217.17 119.38 0)
 		(effects
 			(font
@@ -3611,7 +3611,7 @@
 		)
 		(uuid "36d0182a-0651-401c-9b10-63414922c0eb")
 	)
-	(label "RAM_ADDR_7"
+	(label "RAM_ADDR7"
 		(at 146.05 127 180)
 		(effects
 			(font
@@ -3621,7 +3621,7 @@
 		)
 		(uuid "3b1e2a13-c841-4e26-9510-649dd02ac3c4")
 	)
-	(label "A_REG_1"
+	(label "A_REG1"
 		(at 36.83 111.76 0)
 		(effects
 			(font
@@ -3631,7 +3631,7 @@
 		)
 		(uuid "3b4cd733-0fbc-4e5d-984f-627a1e6e5a6c")
 	)
-	(label "RAM_ADDR_0"
+	(label "RAM_ADDR0"
 		(at 85.09 104.14 180)
 		(effects
 			(font
@@ -3641,7 +3641,7 @@
 		)
 		(uuid "3dbefdd1-2fec-45a5-b4d1-523f3df3eee2")
 	)
-	(label "DISP_ADDR_7"
+	(label "DISP_ADDR7"
 		(at 33.02 38.1 180)
 		(effects
 			(font
@@ -3651,7 +3651,7 @@
 		)
 		(uuid "3e2efdb8-35ca-4257-a4f9-2e0bc34f74a0")
 	)
-	(label "A_REG_8"
+	(label "A_REG8"
 		(at 157.48 104.14 0)
 		(effects
 			(font
@@ -3661,7 +3661,7 @@
 		)
 		(uuid "3e592ded-82f1-4164-b0b8-fed324ce7259")
 	)
-	(label "RAM_ADDR_14"
+	(label "RAM_ADDR14"
 		(at 265.43 119.38 180)
 		(effects
 			(font
@@ -3671,7 +3671,7 @@
 		)
 		(uuid "3e7d35ee-9e2d-4139-b8fe-cc79d1f6c0cc")
 	)
-	(label "RAM_DATA_15"
+	(label "RAM_DATA15"
 		(at 265.43 46.99 180)
 		(effects
 			(font
@@ -3681,7 +3681,7 @@
 		)
 		(uuid "41059b33-bf57-430f-81f9-acc92e7ebe5d")
 	)
-	(label "RAM_ADDR_8"
+	(label "RAM_ADDR8"
 		(at 137.16 49.53 0)
 		(effects
 			(font
@@ -3691,7 +3691,7 @@
 		)
 		(uuid "44510c85-3229-42ea-bab5-409facb03531")
 	)
-	(label "A_REG_3"
+	(label "A_REG3"
 		(at 55.88 27.94 180)
 		(effects
 			(font
@@ -3701,7 +3701,7 @@
 		)
 		(uuid "4860168a-fbad-4445-84bd-6817ed08927b")
 	)
-	(label "RAM_DATA_11"
+	(label "RAM_DATA11"
 		(at 265.43 36.83 180)
 		(effects
 			(font
@@ -3711,7 +3711,7 @@
 		)
 		(uuid "49e5866f-ecb7-43ba-aed4-686ef8b39dab")
 	)
-	(label "DISP_ADDR_7"
+	(label "DISP_ADDR7"
 		(at 93.98 129.54 0)
 		(effects
 			(font
@@ -3721,7 +3721,7 @@
 		)
 		(uuid "4bb74692-9073-4671-b265-16c14e580931")
 	)
-	(label "RAM_ADDR_13"
+	(label "RAM_ADDR13"
 		(at 265.43 111.76 180)
 		(effects
 			(font
@@ -3731,7 +3731,7 @@
 		)
 		(uuid "4c88020e-29a4-406b-94f1-9a756d2b22a9")
 	)
-	(label "RAM_ADDR_6"
+	(label "RAM_ADDR6"
 		(at 212.09 44.45 0)
 		(effects
 			(font
@@ -3741,7 +3741,7 @@
 		)
 		(uuid "4cfddadc-880a-4362-a99c-273ad86592c8")
 	)
-	(label "A_REG_1"
+	(label "A_REG1"
 		(at 55.88 22.86 180)
 		(effects
 			(font
@@ -3761,7 +3761,7 @@
 		)
 		(uuid "4d33155a-7176-4b0f-bcbd-9770aaf09af7")
 	)
-	(label "RAM_DATA_3"
+	(label "RAM_DATA3"
 		(at 78.74 27.94 180)
 		(effects
 			(font
@@ -3771,7 +3771,7 @@
 		)
 		(uuid "5072734a-8c59-434f-b7b3-072eb3cd3d4e")
 	)
-	(label "RAM_DATA_7"
+	(label "RAM_DATA7"
 		(at 78.74 38.1 180)
 		(effects
 			(font
@@ -3781,7 +3781,7 @@
 		)
 		(uuid "520f0745-ddbc-4681-8253-99457e724a80")
 	)
-	(label "A_REG_6"
+	(label "A_REG6"
 		(at 55.88 35.56 180)
 		(effects
 			(font
@@ -3791,7 +3791,7 @@
 		)
 		(uuid "53901a8d-d8ce-40d7-91c7-d8e0c52758c4")
 	)
-	(label "DISP_ADDR_13"
+	(label "DISP_ADDR13"
 		(at 33.02 53.34 180)
 		(effects
 			(font
@@ -3801,7 +3801,7 @@
 		)
 		(uuid "53d42988-00ac-473a-af2a-85f84fef83d3")
 	)
-	(label "RAM_ADDR_12"
+	(label "RAM_ADDR12"
 		(at 212.09 59.69 0)
 		(effects
 			(font
@@ -3811,7 +3811,17 @@
 		)
 		(uuid "5708eeed-484a-472f-a91c-443984577cc2")
 	)
-	(label "RAM_DATA_14"
+	(label "{RAM_CTRL}"
+		(at 91.44 20.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "57f166ad-786c-4df6-8af0-c42855e633a7")
+	)
+	(label "RAM_DATA14"
 		(at 78.74 55.88 180)
 		(effects
 			(font
@@ -3821,7 +3831,7 @@
 		)
 		(uuid "59c2f284-2c6e-476f-a0de-6e031b0da64e")
 	)
-	(label "RAM_DATA_4"
+	(label "RAM_DATA4"
 		(at 78.74 30.48 180)
 		(effects
 			(font
@@ -3831,7 +3841,7 @@
 		)
 		(uuid "5a2330df-5ec4-4029-850f-ab12fcf152ba")
 	)
-	(label "RAM_DATA_10"
+	(label "RAM_DATA10"
 		(at 78.74 45.72 180)
 		(effects
 			(font
@@ -3841,7 +3851,7 @@
 		)
 		(uuid "5ac4bca7-66ef-45f3-ae1e-38bd27baabb5")
 	)
-	(label "DISP_ADDR_14"
+	(label "DISP_ADDR14"
 		(at 33.02 55.88 180)
 		(effects
 			(font
@@ -3851,7 +3861,7 @@
 		)
 		(uuid "5ff04097-a290-4516-8912-9fb823c957c8")
 	)
-	(label "DISP_ADDR_0"
+	(label "DISP_ADDR0"
 		(at 46.99 106.68 180)
 		(effects
 			(font
@@ -3861,7 +3871,7 @@
 		)
 		(uuid "607129a9-dff2-4f9d-81c4-0bb69070e2f1")
 	)
-	(label "RAM_ADDR_13"
+	(label "RAM_ADDR13"
 		(at 212.09 62.23 0)
 		(effects
 			(font
@@ -3871,7 +3881,7 @@
 		)
 		(uuid "61062f5f-322c-49f5-90eb-9c22814a2395")
 	)
-	(label "A_REG_13"
+	(label "A_REG13"
 		(at 55.88 53.34 180)
 		(effects
 			(font
@@ -3881,7 +3891,7 @@
 		)
 		(uuid "61d2537a-7ec2-4d80-8460-5b61d41118cf")
 	)
-	(label "A_REG_5"
+	(label "A_REG5"
 		(at 97.79 111.76 0)
 		(effects
 			(font
@@ -3891,7 +3901,7 @@
 		)
 		(uuid "6221ac9a-80e1-43ed-a5af-761b471e8587")
 	)
-	(label "RAM_DATA_7"
+	(label "RAM_DATA7"
 		(at 190.5 46.99 180)
 		(effects
 			(font
@@ -3901,7 +3911,7 @@
 		)
 		(uuid "64e0ea7d-52d9-45b1-b16e-ea7007ac07d4")
 	)
-	(label "RAM_ADDR_10"
+	(label "RAM_ADDR10"
 		(at 212.09 54.61 0)
 		(effects
 			(font
@@ -3911,7 +3921,7 @@
 		)
 		(uuid "651e58bb-e468-43e2-8fe9-ca18e7cfde71")
 	)
-	(label "DISP_ADDR_3"
+	(label "DISP_ADDR3"
 		(at 33.02 129.54 0)
 		(effects
 			(font
@@ -3921,7 +3931,7 @@
 		)
 		(uuid "655ae6a1-687b-4207-aeed-174927d75e25")
 	)
-	(label "RAM_DATA_6"
+	(label "RAM_DATA6"
 		(at 78.74 35.56 180)
 		(effects
 			(font
@@ -3931,7 +3941,7 @@
 		)
 		(uuid "68d145b0-26bc-4ae3-a83a-85d08368b8a0")
 	)
-	(label "RAM_DATA_8"
+	(label "RAM_DATA8"
 		(at 78.74 40.64 180)
 		(effects
 			(font
@@ -3941,7 +3951,7 @@
 		)
 		(uuid "69010940-d00b-4e50-867e-3fde3e6b0f31")
 	)
-	(label "A_REG_2"
+	(label "A_REG2"
 		(at 55.88 25.4 180)
 		(effects
 			(font
@@ -3951,7 +3961,7 @@
 		)
 		(uuid "696295ca-22d1-46a0-ba5b-b3405cb89f02")
 	)
-	(label "RAM_ADDR_6"
+	(label "RAM_ADDR6"
 		(at 137.16 44.45 0)
 		(effects
 			(font
@@ -3961,7 +3971,7 @@
 		)
 		(uuid "6a4495e8-4ed8-491c-9266-86d8d6994f0a")
 	)
-	(label "A_REG_0"
+	(label "A_REG0"
 		(at 46.99 104.14 180)
 		(effects
 			(font
@@ -3971,7 +3981,7 @@
 		)
 		(uuid "6ac055ee-e8a4-4fc4-8a32-a98f939b10c8")
 	)
-	(label "DISP_ADDR_9"
+	(label "DISP_ADDR9"
 		(at 33.02 43.18 180)
 		(effects
 			(font
@@ -3981,7 +3991,7 @@
 		)
 		(uuid "6cceffab-4d21-401a-b428-c8284369700b")
 	)
-	(label "RAM_ADDR_11"
+	(label "RAM_ADDR11"
 		(at 205.74 127 180)
 		(effects
 			(font
@@ -3991,7 +4001,7 @@
 		)
 		(uuid "6f11d0b8-5af5-48f1-96d9-74eacfd8041b")
 	)
-	(label "A_REG_7"
+	(label "A_REG7"
 		(at 97.79 127 0)
 		(effects
 			(font
@@ -4011,7 +4021,7 @@
 		)
 		(uuid "70ff838b-86a2-4e13-8966-7f58b65640c1")
 	)
-	(label "DISP_ADDR_11"
+	(label "DISP_ADDR11"
 		(at 153.67 129.54 0)
 		(effects
 			(font
@@ -4022,7 +4032,7 @@
 		(uuid "71280e06-7771-4772-b201-ddb1b3850051")
 	)
 	(label "RAM_CS"
-		(at 95.25 20.32 0)
+		(at 92.71 22.86 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4031,7 +4041,7 @@
 		)
 		(uuid "72823eca-23d8-4392-95a7-078405107520")
 	)
-	(label "A_REG_14"
+	(label "A_REG14"
 		(at 55.88 55.88 180)
 		(effects
 			(font
@@ -4041,7 +4051,7 @@
 		)
 		(uuid "72d06151-4f11-41d2-a4db-c2a241e6460e")
 	)
-	(label "DISP_ADDR_11"
+	(label "DISP_ADDR11"
 		(at 33.02 48.26 180)
 		(effects
 			(font
@@ -4051,7 +4061,7 @@
 		)
 		(uuid "751747dd-99d0-41c6-a0e3-de9779f4d070")
 	)
-	(label "RAM_ADDR_4"
+	(label "RAM_ADDR4"
 		(at 137.16 39.37 0)
 		(effects
 			(font
@@ -4061,7 +4071,7 @@
 		)
 		(uuid "772b5aed-f1ea-4446-9ec5-591d5460a705")
 	)
-	(label "A_REG_7"
+	(label "A_REG7"
 		(at 55.88 38.1 180)
 		(effects
 			(font
@@ -4071,7 +4081,7 @@
 		)
 		(uuid "77b06b38-9d1f-4b69-93c8-b2f7addf8a68")
 	)
-	(label "A_REG_5"
+	(label "A_REG5"
 		(at 55.88 33.02 180)
 		(effects
 			(font
@@ -4081,7 +4091,7 @@
 		)
 		(uuid "798c4a8d-d29f-4785-b83c-a78a536f0713")
 	)
-	(label "DISP_ADDR_5"
+	(label "DISP_ADDR5"
 		(at 33.02 33.02 180)
 		(effects
 			(font
@@ -4091,7 +4101,7 @@
 		)
 		(uuid "7a5c6788-8422-4b4a-a416-ba4ac1650924")
 	)
-	(label "RAM_ADDR_6"
+	(label "RAM_ADDR6"
 		(at 146.05 119.38 180)
 		(effects
 			(font
@@ -4111,7 +4121,7 @@
 		)
 		(uuid "7a904d56-a4d7-46e7-8c07-7e79c345fdd0")
 	)
-	(label "RAM_DATA_8"
+	(label "RAM_DATA8"
 		(at 265.43 29.21 180)
 		(effects
 			(font
@@ -4121,7 +4131,7 @@
 		)
 		(uuid "7b1a182c-9cee-4f09-9e54-86eea57670a3")
 	)
-	(label "RAM_DATA_2"
+	(label "RAM_DATA2"
 		(at 190.5 34.29 180)
 		(effects
 			(font
@@ -4131,7 +4141,7 @@
 		)
 		(uuid "7bb7cb45-edb3-430e-8231-546aae358510")
 	)
-	(label "DISP_ADDR_1"
+	(label "DISP_ADDR1"
 		(at 33.02 114.3 0)
 		(effects
 			(font
@@ -4141,7 +4151,7 @@
 		)
 		(uuid "81990504-64c8-492f-98a2-72417b6f634d")
 	)
-	(label "RAM_ADDR_3"
+	(label "RAM_ADDR3"
 		(at 212.09 36.83 0)
 		(effects
 			(font
@@ -4151,7 +4161,7 @@
 		)
 		(uuid "8396e7fd-d5e8-45fb-9f7d-6c6c43bcc40b")
 	)
-	(label "DISP_ADDR_6"
+	(label "DISP_ADDR6"
 		(at 93.98 121.92 0)
 		(effects
 			(font
@@ -4161,7 +4171,7 @@
 		)
 		(uuid "87ddef37-07b7-4792-b002-4f54223fcf4c")
 	)
-	(label "RAM_ADDR_9"
+	(label "RAM_ADDR9"
 		(at 205.74 111.76 180)
 		(effects
 			(font
@@ -4171,7 +4181,7 @@
 		)
 		(uuid "88a78991-a98d-4c55-9cad-ece328e6c9c1")
 	)
-	(label "A_REG_9"
+	(label "A_REG9"
 		(at 55.88 43.18 180)
 		(effects
 			(font
@@ -4182,7 +4192,7 @@
 		(uuid "8a27a1a4-4649-4350-ad95-659a39af15b5")
 	)
 	(label "RAM_WE"
-		(at 95.25 25.4 0)
+		(at 92.71 27.94 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4191,7 +4201,7 @@
 		)
 		(uuid "8aaf188b-2737-42cd-85b6-e51773610409")
 	)
-	(label "A_REG_12"
+	(label "A_REG12"
 		(at 217.17 104.14 0)
 		(effects
 			(font
@@ -4201,7 +4211,7 @@
 		)
 		(uuid "8b06ae80-0ad1-41bd-91ef-a69b547264b0")
 	)
-	(label "RAM_ADDR_5"
+	(label "RAM_ADDR5"
 		(at 212.09 41.91 0)
 		(effects
 			(font
@@ -4211,7 +4221,7 @@
 		)
 		(uuid "90cdc295-eb6c-4c85-b26e-ecd5a465f630")
 	)
-	(label "RAM_DATA_1"
+	(label "RAM_DATA1"
 		(at 78.74 22.86 180)
 		(effects
 			(font
@@ -4221,7 +4231,7 @@
 		)
 		(uuid "911a3a06-74de-4dc1-8e28-8471518156cf")
 	)
-	(label "A_REG_6"
+	(label "A_REG6"
 		(at 97.79 119.38 0)
 		(effects
 			(font
@@ -4231,7 +4241,7 @@
 		)
 		(uuid "938e9af4-0830-4f50-a476-1fbce333980c")
 	)
-	(label "RAM_ADDR_1"
+	(label "RAM_ADDR1"
 		(at 137.16 31.75 0)
 		(effects
 			(font
@@ -4241,7 +4251,7 @@
 		)
 		(uuid "95ffddc9-cbaf-4711-b2a5-19f3dd0b4641")
 	)
-	(label "A_REG_8"
+	(label "A_REG8"
 		(at 55.88 40.64 180)
 		(effects
 			(font
@@ -4251,7 +4261,7 @@
 		)
 		(uuid "965cc552-e24c-4ba7-99dc-6b3690c26cf8")
 	)
-	(label "DISP_ADDR_10"
+	(label "DISP_ADDR10"
 		(at 33.02 45.72 180)
 		(effects
 			(font
@@ -4261,7 +4271,7 @@
 		)
 		(uuid "99471360-280b-407f-9966-43550af7e30e")
 	)
-	(label "RAM_ADDR_5"
+	(label "RAM_ADDR5"
 		(at 137.16 41.91 0)
 		(effects
 			(font
@@ -4271,7 +4281,7 @@
 		)
 		(uuid "99a16e20-e5f5-4c9b-90ee-a32ef5d7c93c")
 	)
-	(label "RAM_ADDR_13"
+	(label "RAM_ADDR13"
 		(at 137.16 62.23 0)
 		(effects
 			(font
@@ -4281,7 +4291,7 @@
 		)
 		(uuid "9a652ab1-b9fe-40e3-ab4e-81982023bb0c")
 	)
-	(label "RAM_DATA_12"
+	(label "RAM_DATA12"
 		(at 78.74 50.8 180)
 		(effects
 			(font
@@ -4301,7 +4311,7 @@
 		)
 		(uuid "9c339fb5-892c-4424-99a3-ac921bfe9ad0")
 	)
-	(label "RAM_DATA_14"
+	(label "RAM_DATA14"
 		(at 265.43 44.45 180)
 		(effects
 			(font
@@ -4311,7 +4321,7 @@
 		)
 		(uuid "9cca8c7b-25d1-4b74-b0a9-ac7a8dce9944")
 	)
-	(label "DISP_ADDR_6"
+	(label "DISP_ADDR6"
 		(at 33.02 35.56 180)
 		(effects
 			(font
@@ -4321,7 +4331,7 @@
 		)
 		(uuid "9ed537e7-2c0b-4b4f-b92a-7c0ccf6f884a")
 	)
-	(label "RAM_ADDR_3"
+	(label "RAM_ADDR3"
 		(at 85.09 127 180)
 		(effects
 			(font
@@ -4331,7 +4341,7 @@
 		)
 		(uuid "a36e16fa-4087-456d-bb5f-75106ea2a75e")
 	)
-	(label "RAM_ADDR_0"
+	(label "RAM_ADDR0"
 		(at 212.09 29.21 0)
 		(effects
 			(font
@@ -4341,7 +4351,7 @@
 		)
 		(uuid "a9c41567-3876-4338-8c1b-0116b9f3ca23")
 	)
-	(label "RAM_ADDR_3"
+	(label "RAM_ADDR3"
 		(at 137.16 36.83 0)
 		(effects
 			(font
@@ -4351,7 +4361,7 @@
 		)
 		(uuid "abb9fdb2-d910-4d7d-9fa5-0d7d19d74c6e")
 	)
-	(label "RAM_ADDR_2"
+	(label "RAM_ADDR2"
 		(at 85.09 119.38 180)
 		(effects
 			(font
@@ -4361,7 +4371,7 @@
 		)
 		(uuid "b3a61858-e6f4-4bb6-a481-146f0003288e")
 	)
-	(label "RAM_DATA_10"
+	(label "RAM_DATA10"
 		(at 265.43 34.29 180)
 		(effects
 			(font
@@ -4371,7 +4381,7 @@
 		)
 		(uuid "b3c4fb51-6302-46ef-97e9-20d241a44e4e")
 	)
-	(label "RAM_DATA_1"
+	(label "RAM_DATA1"
 		(at 190.5 31.75 180)
 		(effects
 			(font
@@ -4381,7 +4391,7 @@
 		)
 		(uuid "b4679110-7e7f-45cb-af81-5cc898c8b45f")
 	)
-	(label "RAM_DATA_15"
+	(label "RAM_DATA15"
 		(at 78.74 58.42 180)
 		(effects
 			(font
@@ -4391,7 +4401,7 @@
 		)
 		(uuid "b4981c1a-1ff1-4174-a416-623aca093d0f")
 	)
-	(label "DISP_ADDR_2"
+	(label "DISP_ADDR2"
 		(at 33.02 25.4 180)
 		(effects
 			(font
@@ -4411,7 +4421,7 @@
 		)
 		(uuid "b6e759a5-5c8b-49b6-8dd8-a5b62223cac7")
 	)
-	(label "RAM_ADDR_7"
+	(label "RAM_ADDR7"
 		(at 212.09 46.99 0)
 		(effects
 			(font
@@ -4421,7 +4431,7 @@
 		)
 		(uuid "b937a330-22f6-4d32-8944-8468c369bbca")
 	)
-	(label "A_REG_11"
+	(label "A_REG11"
 		(at 157.48 127 0)
 		(effects
 			(font
@@ -4431,7 +4441,7 @@
 		)
 		(uuid "b93c360c-6367-443a-95f7-6b1dfa85f858")
 	)
-	(label "RAM_ADDR_9"
+	(label "RAM_ADDR9"
 		(at 212.09 52.07 0)
 		(effects
 			(font
@@ -4451,7 +4461,7 @@
 		)
 		(uuid "ba6362ce-333c-47b0-a6ff-c86afb7a7c7b")
 	)
-	(label "RAM_DATA_0"
+	(label "RAM_DATA0"
 		(at 78.74 20.32 180)
 		(effects
 			(font
@@ -4471,7 +4481,7 @@
 		)
 		(uuid "bf22d641-ab4a-473d-ac1d-e772f10fd779")
 	)
-	(label "DISP_ADDR_4"
+	(label "DISP_ADDR4"
 		(at 93.98 106.68 0)
 		(effects
 			(font
@@ -4481,7 +4491,7 @@
 		)
 		(uuid "c0520530-f79e-4e13-8744-eac68b3e41f8")
 	)
-	(label "RAM_DATA_5"
+	(label "RAM_DATA5"
 		(at 78.74 33.02 180)
 		(effects
 			(font
@@ -4491,7 +4501,7 @@
 		)
 		(uuid "c0d5fd97-caf8-4e28-bec6-2c776eafbf28")
 	)
-	(label "RAM_ADDR_1"
+	(label "RAM_ADDR1"
 		(at 212.09 31.75 0)
 		(effects
 			(font
@@ -4501,7 +4511,7 @@
 		)
 		(uuid "c280c5f2-05e1-4869-b3cb-e2ad746dc778")
 	)
-	(label "DISP_ADDR_0"
+	(label "DISP_ADDR0"
 		(at 33.02 20.32 180)
 		(effects
 			(font
@@ -4511,7 +4521,7 @@
 		)
 		(uuid "c3d572b0-a2e2-4610-959f-0af0ae58b296")
 	)
-	(label "RAM_DATA_3"
+	(label "RAM_DATA3"
 		(at 190.5 36.83 180)
 		(effects
 			(font
@@ -4521,7 +4531,7 @@
 		)
 		(uuid "c7f13d5c-d988-4550-b712-db4fac4d632c")
 	)
-	(label "RAM_ADDR_8"
+	(label "RAM_ADDR8"
 		(at 212.09 49.53 0)
 		(effects
 			(font
@@ -4531,7 +4541,7 @@
 		)
 		(uuid "c8eebd19-0b84-4eed-903f-1b71577b955d")
 	)
-	(label "A_REG_9"
+	(label "A_REG9"
 		(at 157.48 111.76 0)
 		(effects
 			(font
@@ -4541,7 +4551,7 @@
 		)
 		(uuid "c98c6874-40fb-4e7a-a3b6-6fc5757f8cbd")
 	)
-	(label "RAM_ADDR_10"
+	(label "RAM_ADDR10"
 		(at 205.74 119.38 180)
 		(effects
 			(font
@@ -4551,7 +4561,7 @@
 		)
 		(uuid "ca5a0978-41ab-4725-8ed8-6fec0eb0416f")
 	)
-	(label "RAM_DATA_0"
+	(label "RAM_DATA0"
 		(at 190.5 29.21 180)
 		(effects
 			(font
@@ -4561,7 +4571,7 @@
 		)
 		(uuid "ca7351d3-f260-4819-8956-776144d06262")
 	)
-	(label "A_REG_4"
+	(label "A_REG4"
 		(at 55.88 30.48 180)
 		(effects
 			(font
@@ -4571,7 +4581,7 @@
 		)
 		(uuid "cbafb14b-4785-4a23-8f48-ff70c6d69d82")
 	)
-	(label "A_REG_0"
+	(label "A_REG0"
 		(at 55.88 20.32 180)
 		(effects
 			(font
@@ -4581,7 +4591,7 @@
 		)
 		(uuid "ccaa5e8b-56a5-4539-b697-faad6004d135")
 	)
-	(label "RAM_DATA_9"
+	(label "RAM_DATA9"
 		(at 78.74 43.18 180)
 		(effects
 			(font
@@ -4591,7 +4601,7 @@
 		)
 		(uuid "cdd01d6e-9ab2-4891-8303-5bbdfb486b7d")
 	)
-	(label "RAM_ADDR_11"
+	(label "RAM_ADDR11"
 		(at 212.09 57.15 0)
 		(effects
 			(font
@@ -4621,7 +4631,7 @@
 		)
 		(uuid "d00ee46d-84aa-4d69-82a0-f4edd237de6a")
 	)
-	(label "RAM_ADDR_2"
+	(label "RAM_ADDR2"
 		(at 137.16 34.29 0)
 		(effects
 			(font
@@ -4631,7 +4641,7 @@
 		)
 		(uuid "d5dfd8b2-99f7-4955-a464-16e39ffa5b94")
 	)
-	(label "RAM_ADDR_9"
+	(label "RAM_ADDR9"
 		(at 137.16 52.07 0)
 		(effects
 			(font
@@ -4641,7 +4651,7 @@
 		)
 		(uuid "d84e39fc-adf8-48fa-98bd-8cb56d5fa490")
 	)
-	(label "DISP_ADDR_8"
+	(label "DISP_ADDR8"
 		(at 153.67 106.68 0)
 		(effects
 			(font
@@ -4652,7 +4662,7 @@
 		(uuid "dd1d60fe-2f8e-44f6-911d-8af53e2a055c")
 	)
 	(label "RAM_SELECT"
-		(at 91.44 27.94 0)
+		(at 92.71 30.48 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4661,7 +4671,7 @@
 		)
 		(uuid "e01cf300-8780-4ae5-bc93-ddbe493d2cff")
 	)
-	(label "RAM_ADDR_8"
+	(label "RAM_ADDR8"
 		(at 205.74 104.14 180)
 		(effects
 			(font
@@ -4671,7 +4681,7 @@
 		)
 		(uuid "e3a3240e-5205-4639-9384-c74b8fce9b71")
 	)
-	(label "A_REG_13"
+	(label "A_REG13"
 		(at 217.17 111.76 0)
 		(effects
 			(font
@@ -4681,7 +4691,7 @@
 		)
 		(uuid "e55fe0b1-88e3-42dd-a168-150e56332998")
 	)
-	(label "DISP_ADDR_5"
+	(label "DISP_ADDR5"
 		(at 93.98 114.3 0)
 		(effects
 			(font
@@ -4691,7 +4701,7 @@
 		)
 		(uuid "e62258c2-8d17-4fd0-a7bf-97d58d803831")
 	)
-	(label "RAM_ADDR_4"
+	(label "RAM_ADDR4"
 		(at 212.09 39.37 0)
 		(effects
 			(font
@@ -4701,7 +4711,7 @@
 		)
 		(uuid "e91b02e5-a0cc-4465-b91a-803fea5209a4")
 	)
-	(label "RAM_ADDR_4"
+	(label "RAM_ADDR4"
 		(at 146.05 104.14 180)
 		(effects
 			(font
@@ -4711,7 +4721,7 @@
 		)
 		(uuid "eb14a2de-47ab-42e7-acb5-88d4ace5cca8")
 	)
-	(label "RAM_ADDR_2"
+	(label "RAM_ADDR2"
 		(at 212.09 34.29 0)
 		(effects
 			(font
@@ -4721,7 +4731,7 @@
 		)
 		(uuid "eb901ab0-ce16-4fba-a413-4a17a588cca1")
 	)
-	(label "RAM_DATA_13"
+	(label "RAM_DATA13"
 		(at 265.43 41.91 180)
 		(effects
 			(font
@@ -4731,7 +4741,7 @@
 		)
 		(uuid "ec47a41a-2f51-4bd6-9408-784434eca659")
 	)
-	(label "A_REG_11"
+	(label "A_REG11"
 		(at 55.88 48.26 180)
 		(effects
 			(font
@@ -4741,7 +4751,7 @@
 		)
 		(uuid "ef4f3008-efdf-405d-ae04-02e63da49fbf")
 	)
-	(label "RAM_ADDR_14"
+	(label "RAM_ADDR14"
 		(at 137.16 64.77 0)
 		(effects
 			(font
@@ -4751,7 +4761,7 @@
 		)
 		(uuid "f0ae64e7-dec7-462e-9f89-9ab5b79c55f9")
 	)
-	(label "RAM_DATA_9"
+	(label "RAM_DATA9"
 		(at 265.43 31.75 180)
 		(effects
 			(font
@@ -4761,7 +4771,7 @@
 		)
 		(uuid "f1e1d9f0-254d-491d-93db-a15cf1da0c6f")
 	)
-	(label "A_REG_3"
+	(label "A_REG3"
 		(at 36.83 127 0)
 		(effects
 			(font
@@ -4771,7 +4781,7 @@
 		)
 		(uuid "f6c49eb3-9821-42a2-a9db-0c884a49860d")
 	)
-	(label "DISP_ADDR_3"
+	(label "DISP_ADDR3"
 		(at 33.02 27.94 180)
 		(effects
 			(font
@@ -4781,7 +4791,7 @@
 		)
 		(uuid "f8785226-c481-4410-8f5e-4f571c1331ab")
 	)
-	(label "A_REG_4"
+	(label "A_REG4"
 		(at 97.79 104.14 0)
 		(effects
 			(font
@@ -4791,7 +4801,7 @@
 		)
 		(uuid "f929a462-6ae1-41ec-b81a-a16fe426060f")
 	)
-	(label "A_REG_12"
+	(label "A_REG12"
 		(at 55.88 50.8 180)
 		(effects
 			(font
@@ -4801,7 +4811,7 @@
 		)
 		(uuid "f99d2fa1-a6c9-4ef4-973d-22f8d15f6c18")
 	)
-	(label "RAM_ADDR_1"
+	(label "RAM_ADDR1"
 		(at 85.09 111.76 180)
 		(effects
 			(font
@@ -4811,7 +4821,7 @@
 		)
 		(uuid "fa2916e9-e6da-4d81-9835-9f13643aba92")
 	)
-	(label "DISP_ADDR_9"
+	(label "DISP_ADDR9"
 		(at 153.67 114.3 0)
 		(effects
 			(font
@@ -4821,7 +4831,7 @@
 		)
 		(uuid "fa53fe23-5bc8-420e-8349-92dbb5a22a03")
 	)
-	(label "A_REG_10"
+	(label "A_REG10"
 		(at 157.48 119.38 0)
 		(effects
 			(font
@@ -4831,7 +4841,7 @@
 		)
 		(uuid "fb4fcbd5-3170-4154-9074-9d077ec612bd")
 	)
-	(label "DISP_ADDR_1"
+	(label "DISP_ADDR1"
 		(at 33.02 22.86 180)
 		(effects
 			(font
@@ -4841,7 +4851,7 @@
 		)
 		(uuid "fb66252b-5499-455a-b5ff-c05539659d8f")
 	)
-	(label "RAM_ADDR_5"
+	(label "RAM_ADDR5"
 		(at 146.05 111.76 180)
 		(effects
 			(font
@@ -4851,7 +4861,7 @@
 		)
 		(uuid "fbeb1878-7298-483d-9e5a-88332a48a126")
 	)
-	(label "RAM_ADDR_0"
+	(label "RAM_ADDR0"
 		(at 137.16 29.21 0)
 		(effects
 			(font
@@ -4861,7 +4871,7 @@
 		)
 		(uuid "fc3c4e8d-5366-4c82-8182-fbd80ed12102")
 	)
-	(label "RAM_ADDR_12"
+	(label "RAM_ADDR12"
 		(at 137.16 59.69 0)
 		(effects
 			(font
@@ -4871,7 +4881,7 @@
 		)
 		(uuid "fcd85888-4e8d-4c54-9cab-a1783e939717")
 	)
-	(label "A_REG_2"
+	(label "A_REG2"
 		(at 36.83 119.38 0)
 		(effects
 			(font

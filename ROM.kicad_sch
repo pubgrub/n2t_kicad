@@ -3408,7 +3408,7 @@
 		)
 		(uuid "fec0ab19-8ebe-434e-8d3d-2d1b61631a3b")
 	)
-	(label "PRG_CNT_ADDR_10"
+	(label "PRG_CNT_ADDR10"
 		(at 58.42 48.26 180)
 		(effects
 			(font
@@ -3418,7 +3418,7 @@
 		)
 		(uuid "037701fd-5173-4103-aa5a-51c54f50d773")
 	)
-	(label "DISP_ADDR_7"
+	(label "DISP_ADDR7"
 		(at 93.98 137.16 0)
 		(effects
 			(font
@@ -3428,7 +3428,7 @@
 		)
 		(uuid "04bfd529-6adc-4620-8d0e-20312801380b")
 	)
-	(label "DISP_ADDR_3"
+	(label "DISP_ADDR3"
 		(at 33.02 30.48 180)
 		(effects
 			(font
@@ -3438,7 +3438,7 @@
 		)
 		(uuid "060a4073-a9e1-4b6c-80b0-e3bcc599dc30")
 	)
-	(label "ROM_DATA_0"
+	(label "ROM_DATA0"
 		(at 204.47 29.21 180)
 		(effects
 			(font
@@ -3448,7 +3448,7 @@
 		)
 		(uuid "081c9676-ba40-4472-93c2-63b286c4816c")
 	)
-	(label "PRG_CNT_ADDR_2"
+	(label "PRG_CNT_ADDR2"
 		(at 58.42 27.94 180)
 		(effects
 			(font
@@ -3458,7 +3458,7 @@
 		)
 		(uuid "08b447eb-5af1-472d-af9a-6b895a4975d3")
 	)
-	(label "ROM_ADDR_0"
+	(label "ROM_ADDR0"
 		(at 83.82 111.76 180)
 		(effects
 			(font
@@ -3468,7 +3468,7 @@
 		)
 		(uuid "0ba814f4-de91-427a-92be-858fabfbc5aa")
 	)
-	(label "DISP_ADDR_1"
+	(label "DISP_ADDR1"
 		(at 33.02 25.4 180)
 		(effects
 			(font
@@ -3478,7 +3478,7 @@
 		)
 		(uuid "0d868ffd-0bc5-4d68-9e21-902050fbf4e1")
 	)
-	(label "ROM_DATA_13"
+	(label "ROM_DATA13"
 		(at 269.24 41.91 180)
 		(effects
 			(font
@@ -3488,7 +3488,7 @@
 		)
 		(uuid "1094a0c7-de71-4839-b008-afc34ec14e04")
 	)
-	(label "PRG_CNT_ADDR_11"
+	(label "PRG_CNT_ADDR11"
 		(at 58.42 50.8 180)
 		(effects
 			(font
@@ -3498,7 +3498,7 @@
 		)
 		(uuid "11be5637-b765-413a-985a-0a4d17b57dea")
 	)
-	(label "DISP_ADDR_12"
+	(label "DISP_ADDR12"
 		(at 33.02 53.34 180)
 		(effects
 			(font
@@ -3508,7 +3508,7 @@
 		)
 		(uuid "1660c916-eef9-44ce-ba83-bd5d8a42d973")
 	)
-	(label "PRG_CNT_ADDR_3"
+	(label "PRG_CNT_ADDR3"
 		(at 58.42 30.48 180)
 		(effects
 			(font
@@ -3518,7 +3518,7 @@
 		)
 		(uuid "17013a07-6c4b-45c7-978d-3633902f9889")
 	)
-	(label "ROM_DATA_5"
+	(label "ROM_DATA5"
 		(at 204.47 41.91 180)
 		(effects
 			(font
@@ -3528,7 +3528,7 @@
 		)
 		(uuid "190554c1-a083-450f-9f8c-44cd6145537d")
 	)
-	(label "PrgCnt_ADDR_2"
+	(label "PRG_CNT_ADDR2"
 		(at 30.48 127 0)
 		(effects
 			(font
@@ -3538,7 +3538,7 @@
 		)
 		(uuid "1dd5c451-86b4-4781-8de7-c493affa5007")
 	)
-	(label "ROM_ADDR_6"
+	(label "ROM_ADDR6"
 		(at 215.9 44.45 0)
 		(effects
 			(font
@@ -3548,7 +3548,7 @@
 		)
 		(uuid "1e8f313a-b84b-401a-9a10-4e2f6078ed55")
 	)
-	(label "DISP_ADDR_10"
+	(label "DISP_ADDR10"
 		(at 33.02 48.26 180)
 		(effects
 			(font
@@ -3558,7 +3558,7 @@
 		)
 		(uuid "1eb4a6c4-61c5-4a91-aac3-f01e1b77f4d5")
 	)
-	(label "ROM_ADDR_12"
+	(label "ROM_ADDR12"
 		(at 273.05 111.76 180)
 		(effects
 			(font
@@ -3578,7 +3578,7 @@
 		)
 		(uuid "23b05453-8642-4078-b647-eeb8f6798b61")
 	)
-	(label "ROM_ADDR_10"
+	(label "ROM_ADDR10"
 		(at 208.28 127 180)
 		(effects
 			(font
@@ -3588,7 +3588,7 @@
 		)
 		(uuid "23bc3862-4d76-4812-b4d5-dd6914931b70")
 	)
-	(label "PrgCnt_ADDR_13"
+	(label "PRG_CNT_ADDR13"
 		(at 219.71 119.38 0)
 		(effects
 			(font
@@ -3598,7 +3598,7 @@
 		)
 		(uuid "24673d8f-dc13-4e54-90c6-791140df033e")
 	)
-	(label "PrgCnt_ADDR_1"
+	(label "PRG_CNT_ADDR1"
 		(at 30.48 119.38 0)
 		(effects
 			(font
@@ -3608,7 +3608,7 @@
 		)
 		(uuid "24a8bf77-8eb0-4f36-93c7-a5c7fb367df5")
 	)
-	(label "DISP_ADDR_5"
+	(label "DISP_ADDR5"
 		(at 33.02 35.56 180)
 		(effects
 			(font
@@ -3618,7 +3618,7 @@
 		)
 		(uuid "28974900-590e-4cf1-ba04-0f903d2fb7ed")
 	)
-	(label "ROM_ADDR_1"
+	(label "ROM_ADDR1"
 		(at 83.82 119.38 180)
 		(effects
 			(font
@@ -3628,7 +3628,7 @@
 		)
 		(uuid "2bbd9473-12c2-4eb2-b4bb-aeb257a8f26b")
 	)
-	(label "ROM_ADDR_7"
+	(label "ROM_ADDR7"
 		(at 144.78 134.62 180)
 		(effects
 			(font
@@ -3638,7 +3638,7 @@
 		)
 		(uuid "2d398d34-3261-4ccb-9d5a-1829f773da0c")
 	)
-	(label "ROM_ADDR_2"
+	(label "ROM_ADDR2"
 		(at 151.13 34.29 0)
 		(effects
 			(font
@@ -3648,7 +3648,7 @@
 		)
 		(uuid "2ff0a6c3-c967-423a-9166-5cfbb5ee15ac")
 	)
-	(label "PrgCnt_ADDR_12"
+	(label "PRG_CNT_ADDR12"
 		(at 219.71 111.76 0)
 		(effects
 			(font
@@ -3658,7 +3658,7 @@
 		)
 		(uuid "3014b442-4949-4393-8249-47a2a53a15cd")
 	)
-	(label "PrgCnt_ADDR_3"
+	(label "PRG_CNT_ADDR3"
 		(at 30.48 134.62 0)
 		(effects
 			(font
@@ -3668,7 +3668,7 @@
 		)
 		(uuid "339da838-5d43-48e2-9a66-60fa8ce86ac5")
 	)
-	(label "ROM_ADDR_5"
+	(label "ROM_ADDR5"
 		(at 144.78 119.38 180)
 		(effects
 			(font
@@ -3678,7 +3678,7 @@
 		)
 		(uuid "349ffb51-b6dd-4ad8-9fdb-2a49e13dabb1")
 	)
-	(label "ROM_DATA_2"
+	(label "ROM_DATA2"
 		(at 204.47 34.29 180)
 		(effects
 			(font
@@ -3688,7 +3688,7 @@
 		)
 		(uuid "35e5f5ab-c5e4-456a-9a73-2d388e37c155")
 	)
-	(label "ROM_DATA_6"
+	(label "ROM_DATA6"
 		(at 85.09 38.1 180)
 		(effects
 			(font
@@ -3698,7 +3698,7 @@
 		)
 		(uuid "3c45409e-38f5-4bfd-8220-a218f884539f")
 	)
-	(label "ROM_DATA_11"
+	(label "ROM_DATA11"
 		(at 85.09 50.8 180)
 		(effects
 			(font
@@ -3708,7 +3708,7 @@
 		)
 		(uuid "40fa48e6-e295-40bb-a304-bb768b731ece")
 	)
-	(label "DISP_ADDR_2"
+	(label "DISP_ADDR2"
 		(at 33.02 129.54 0)
 		(effects
 			(font
@@ -3718,7 +3718,7 @@
 		)
 		(uuid "417ca167-8bca-4006-8c18-c84ce6b8518f")
 	)
-	(label "ROM_ADDR_8"
+	(label "ROM_ADDR8"
 		(at 151.13 49.53 0)
 		(effects
 			(font
@@ -3728,7 +3728,7 @@
 		)
 		(uuid "428caed8-0df9-4f23-8cf5-a8a3e9892039")
 	)
-	(label "PrgCnt_ADDR_14"
+	(label "PRG_CNT_ADDR14"
 		(at 219.71 127 0)
 		(effects
 			(font
@@ -3738,7 +3738,7 @@
 		)
 		(uuid "440e6958-7cbe-45db-a119-28beebd1eb14")
 	)
-	(label "ROM_ADDR_9"
+	(label "ROM_ADDR9"
 		(at 215.9 52.07 0)
 		(effects
 			(font
@@ -3748,7 +3748,7 @@
 		)
 		(uuid "451ac317-9923-4ed9-b224-36553f462495")
 	)
-	(label "PrgCnt_ADDR_10"
+	(label "PRG_CNT_ADDR10"
 		(at 154.94 127 0)
 		(effects
 			(font
@@ -3758,7 +3758,7 @@
 		)
 		(uuid "47e94234-b67b-4fbd-aec6-86c26df917bc")
 	)
-	(label "ROM_DATA_15"
+	(label "ROM_DATA15"
 		(at 269.24 46.99 180)
 		(effects
 			(font
@@ -3768,7 +3768,7 @@
 		)
 		(uuid "4a6ff2bc-03f3-4f9e-b98a-169f03f7c891")
 	)
-	(label "ROM_ADDR_1"
+	(label "ROM_ADDR1"
 		(at 151.13 31.75 0)
 		(effects
 			(font
@@ -3788,7 +3788,7 @@
 		)
 		(uuid "52a3daa3-c788-452a-9ca4-c59443b33790")
 	)
-	(label "PRG_CNT_ADDR_8"
+	(label "PRG_CNT_ADDR8"
 		(at 58.42 43.18 180)
 		(effects
 			(font
@@ -3798,7 +3798,7 @@
 		)
 		(uuid "531cc0f6-006e-481c-a904-d2acaba2857e")
 	)
-	(label "ROM_ADDR_10"
+	(label "ROM_ADDR10"
 		(at 215.9 54.61 0)
 		(effects
 			(font
@@ -3808,7 +3808,7 @@
 		)
 		(uuid "5439f367-d8f8-4b72-92eb-0c4a9fef3a49")
 	)
-	(label "DISP_ADDR_0"
+	(label "DISP_ADDR0"
 		(at 33.02 22.86 180)
 		(effects
 			(font
@@ -3818,7 +3818,7 @@
 		)
 		(uuid "54a716ba-23b2-4a77-9304-bc6a3d990c42")
 	)
-	(label "ROM_ADDR_0"
+	(label "ROM_ADDR0"
 		(at 215.9 29.21 0)
 		(effects
 			(font
@@ -3828,7 +3828,7 @@
 		)
 		(uuid "54ceb69e-cb93-446e-9a91-18f911ca1665")
 	)
-	(label "ROM_ADDR_4"
+	(label "ROM_ADDR4"
 		(at 215.9 39.37 0)
 		(effects
 			(font
@@ -3838,7 +3838,7 @@
 		)
 		(uuid "556eaf23-dcfa-4973-a886-ab45990072f9")
 	)
-	(label "ROM_DATA_4"
+	(label "ROM_DATA4"
 		(at 85.09 33.02 180)
 		(effects
 			(font
@@ -3848,7 +3848,7 @@
 		)
 		(uuid "57031334-3d73-457e-8ee7-8ae9e07f5d76")
 	)
-	(label "PRG_CNT_ADDR_0"
+	(label "PRG_CNT_ADDR0"
 		(at 58.42 22.86 180)
 		(effects
 			(font
@@ -3858,7 +3858,7 @@
 		)
 		(uuid "585b08ce-b9d0-49c8-bb77-6d1ca0d65e05")
 	)
-	(label "PRG_CNT_ADDR_9"
+	(label "PRG_CNT_ADDR9"
 		(at 58.42 45.72 180)
 		(effects
 			(font
@@ -3868,7 +3868,7 @@
 		)
 		(uuid "5bfcd9ad-ef77-41c1-ac99-132890fe31a9")
 	)
-	(label "ROM_DATA_0"
+	(label "ROM_DATA0"
 		(at 85.09 22.86 180)
 		(effects
 			(font
@@ -3878,7 +3878,7 @@
 		)
 		(uuid "5e03b129-8de2-4eec-8ec5-cfb7e2baa04d")
 	)
-	(label "PRG_CNT_ADDR_13"
+	(label "PRG_CNT_ADDR13"
 		(at 58.42 55.88 180)
 		(effects
 			(font
@@ -3888,7 +3888,7 @@
 		)
 		(uuid "5e62f07a-b69e-4651-bd64-409fd460e0eb")
 	)
-	(label "DISP_ADDR_6"
+	(label "DISP_ADDR6"
 		(at 93.98 129.54 0)
 		(effects
 			(font
@@ -3898,7 +3898,7 @@
 		)
 		(uuid "62cbfb7d-5001-43ea-aad3-bb343bf777bd")
 	)
-	(label "ROM_ADDR_14"
+	(label "ROM_ADDR14"
 		(at 151.13 64.77 0)
 		(effects
 			(font
@@ -3908,7 +3908,7 @@
 		)
 		(uuid "64ff68ba-7277-4ca4-b0e3-902593438d79")
 	)
-	(label "ROM_DATA_13"
+	(label "ROM_DATA13"
 		(at 85.09 55.88 180)
 		(effects
 			(font
@@ -3918,7 +3918,7 @@
 		)
 		(uuid "65a9b293-b555-4239-ab21-cfeedb3cb2f5")
 	)
-	(label "ROM_ADDR_14"
+	(label "ROM_ADDR14"
 		(at 215.9 64.77 0)
 		(effects
 			(font
@@ -3928,7 +3928,7 @@
 		)
 		(uuid "69ebdc74-f609-4eda-8daa-2ee397deae1e")
 	)
-	(label "DISP_ADDR_8"
+	(label "DISP_ADDR8"
 		(at 33.02 43.18 180)
 		(effects
 			(font
@@ -3938,7 +3938,7 @@
 		)
 		(uuid "6a6afe4e-9cc3-402b-ba57-8c8871043ee4")
 	)
-	(label "ROM_ADDR_13"
+	(label "ROM_ADDR13"
 		(at 273.05 119.38 180)
 		(effects
 			(font
@@ -3948,7 +3948,7 @@
 		)
 		(uuid "6b8bb607-6bb7-4a94-9a08-25df484302f6")
 	)
-	(label "ROM_ADDR_3"
+	(label "ROM_ADDR3"
 		(at 215.9 36.83 0)
 		(effects
 			(font
@@ -3958,7 +3958,7 @@
 		)
 		(uuid "6cdf29c6-5c64-4621-897b-13c13d05cf3f")
 	)
-	(label "ROM_ADDR_9"
+	(label "ROM_ADDR9"
 		(at 151.13 52.07 0)
 		(effects
 			(font
@@ -3968,7 +3968,7 @@
 		)
 		(uuid "6db07749-c269-4793-81c8-f19aaf949ec4")
 	)
-	(label "DISP_ADDR_5"
+	(label "DISP_ADDR5"
 		(at 93.98 121.92 0)
 		(effects
 			(font
@@ -3978,7 +3978,7 @@
 		)
 		(uuid "6e28cb3f-8203-4456-8a58-58c97e782802")
 	)
-	(label "PrgCnt_ADDR_11"
+	(label "PRG_CNT_ADDR11"
 		(at 154.94 134.62 0)
 		(effects
 			(font
@@ -3988,7 +3988,7 @@
 		)
 		(uuid "6f6d3671-eab9-41c7-964c-6b6156ae97ad")
 	)
-	(label "ROM_DATA_8"
+	(label "ROM_DATA8"
 		(at 85.09 43.18 180)
 		(effects
 			(font
@@ -3998,7 +3998,7 @@
 		)
 		(uuid "70b17a00-90b6-47b7-95f0-6e4a70ae1405")
 	)
-	(label "ROM_ADDR_7"
+	(label "ROM_ADDR7"
 		(at 215.9 46.99 0)
 		(effects
 			(font
@@ -4008,7 +4008,7 @@
 		)
 		(uuid "738ec0aa-052b-4b39-a16b-956be7e3de60")
 	)
-	(label "ROM_ADDR_6"
+	(label "ROM_ADDR6"
 		(at 144.78 127 180)
 		(effects
 			(font
@@ -4018,7 +4018,7 @@
 		)
 		(uuid "7b0d1802-d046-41e7-8780-2f4f4a7ee8a6")
 	)
-	(label "DISP_ADDR_6"
+	(label "DISP_ADDR6"
 		(at 33.02 38.1 180)
 		(effects
 			(font
@@ -4028,7 +4028,7 @@
 		)
 		(uuid "7b5c1b70-cb36-419c-89e2-f21e7e2790dc")
 	)
-	(label "ROM_ADDR_9"
+	(label "ROM_ADDR9"
 		(at 208.28 119.38 180)
 		(effects
 			(font
@@ -4038,7 +4038,7 @@
 		)
 		(uuid "7daaa2b4-5334-492a-88f0-853e46d47499")
 	)
-	(label "ROM_DATA_6"
+	(label "ROM_DATA6"
 		(at 204.47 44.45 180)
 		(effects
 			(font
@@ -4048,7 +4048,7 @@
 		)
 		(uuid "7ef8874e-c532-4815-92fe-20fafa97f172")
 	)
-	(label "ROM_DATA_3"
+	(label "ROM_DATA3"
 		(at 204.47 36.83 180)
 		(effects
 			(font
@@ -4058,7 +4058,7 @@
 		)
 		(uuid "820c2be0-764d-4440-bad3-b08458b06af0")
 	)
-	(label "ROM_DATA_9"
+	(label "ROM_DATA9"
 		(at 85.09 45.72 180)
 		(effects
 			(font
@@ -4068,7 +4068,7 @@
 		)
 		(uuid "82cef4b7-8766-4289-aad4-b046974894c3")
 	)
-	(label "ROM_ADDR_12"
+	(label "ROM_ADDR12"
 		(at 215.9 59.69 0)
 		(effects
 			(font
@@ -4078,7 +4078,7 @@
 		)
 		(uuid "840ce860-e44b-4552-b0eb-032b1a4846af")
 	)
-	(label "DISP_ADDR_14"
+	(label "DISP_ADDR14"
 		(at 33.02 58.42 180)
 		(effects
 			(font
@@ -4088,7 +4088,7 @@
 		)
 		(uuid "86363e50-2047-4bbe-92dd-d2bda7ef3bf9")
 	)
-	(label "ROM_DATA_7"
+	(label "ROM_DATA7"
 		(at 204.47 46.99 180)
 		(effects
 			(font
@@ -4098,7 +4098,7 @@
 		)
 		(uuid "8658d83d-1527-4229-af9e-202a1960c679")
 	)
-	(label "ROM_DATA_3"
+	(label "ROM_DATA3"
 		(at 85.09 30.48 180)
 		(effects
 			(font
@@ -4108,7 +4108,7 @@
 		)
 		(uuid "86c8ff89-dcb9-4dec-a036-50a3150ac2d5")
 	)
-	(label "PrgCnt_ADDR_5"
+	(label "PRG_CNT_ADDR5"
 		(at 91.44 119.38 0)
 		(effects
 			(font
@@ -4118,7 +4118,7 @@
 		)
 		(uuid "88cd6471-9c96-4bc1-adca-7f1ec7f1a815")
 	)
-	(label "ROM_ADDR_1"
+	(label "ROM_ADDR1"
 		(at 215.9 31.75 0)
 		(effects
 			(font
@@ -4128,7 +4128,7 @@
 		)
 		(uuid "8cf6fe60-9bfd-44b5-b628-e7a1e6775b69")
 	)
-	(label "ROM_ADDR_14"
+	(label "ROM_ADDR14"
 		(at 273.05 127 180)
 		(effects
 			(font
@@ -4138,7 +4138,7 @@
 		)
 		(uuid "8fc58b82-7e04-4def-bb3f-e1723625e44b")
 	)
-	(label "PrgCnt_ADDR_6"
+	(label "PRG_CNT_ADDR6"
 		(at 91.44 127 0)
 		(effects
 			(font
@@ -4148,7 +4148,7 @@
 		)
 		(uuid "9024c0e1-f8af-4134-993f-f42688a5be62")
 	)
-	(label "PrgCnt_ADDR_7"
+	(label "PRG_CNT_ADDR7"
 		(at 91.44 134.62 0)
 		(effects
 			(font
@@ -4158,7 +4158,7 @@
 		)
 		(uuid "92c4c74e-b590-40ae-b039-3872dc04111b")
 	)
-	(label "DISP_ADDR_9"
+	(label "DISP_ADDR9"
 		(at 33.02 45.72 180)
 		(effects
 			(font
@@ -4168,7 +4168,7 @@
 		)
 		(uuid "93bb1ec8-431b-4841-9cf9-2558d89bd8b9")
 	)
-	(label "ROM_DATA_5"
+	(label "ROM_DATA5"
 		(at 85.09 35.56 180)
 		(effects
 			(font
@@ -4178,7 +4178,7 @@
 		)
 		(uuid "9459eb51-f3a2-415f-8f37-9237210053ee")
 	)
-	(label "ROM_ADDR_7"
+	(label "ROM_ADDR7"
 		(at 151.13 46.99 0)
 		(effects
 			(font
@@ -4188,7 +4188,7 @@
 		)
 		(uuid "959e0baf-a91e-4713-a515-e21a456b4d46")
 	)
-	(label "PRG_CNT_ADDR_5"
+	(label "PRG_CNT_ADDR5"
 		(at 58.42 35.56 180)
 		(effects
 			(font
@@ -4198,7 +4198,7 @@
 		)
 		(uuid "9d2b0752-7f5d-4a80-a73b-b8dee97f19b7")
 	)
-	(label "ROM_ADDR_6"
+	(label "ROM_ADDR6"
 		(at 151.13 44.45 0)
 		(effects
 			(font
@@ -4218,7 +4218,7 @@
 		)
 		(uuid "9ef1cdee-7b43-477e-8b2a-cef35890be5c")
 	)
-	(label "ROM_DATA_14"
+	(label "ROM_DATA14"
 		(at 85.09 58.42 180)
 		(effects
 			(font
@@ -4228,7 +4228,7 @@
 		)
 		(uuid "9f4c655a-d5b5-45ba-84d7-a04f1db83ced")
 	)
-	(label "PrgCnt_ADDR_8"
+	(label "PRG_CNT_ADDR8"
 		(at 154.94 111.76 0)
 		(effects
 			(font
@@ -4238,7 +4238,7 @@
 		)
 		(uuid "a06888e3-74df-4f4f-bbcb-c7d574357d0d")
 	)
-	(label "ROM_DATA_12"
+	(label "ROM_DATA12"
 		(at 269.24 39.37 180)
 		(effects
 			(font
@@ -4248,7 +4248,7 @@
 		)
 		(uuid "a0e29613-22b5-4a39-b215-47b0606fc27b")
 	)
-	(label "ROM_DATA_10"
+	(label "ROM_DATA10"
 		(at 85.09 48.26 180)
 		(effects
 			(font
@@ -4258,7 +4258,7 @@
 		)
 		(uuid "a7eae120-3573-4abb-b87d-36e9ccea020a")
 	)
-	(label "ROM_ADDR_0"
+	(label "ROM_ADDR0"
 		(at 151.13 29.21 0)
 		(effects
 			(font
@@ -4268,7 +4268,7 @@
 		)
 		(uuid "a8cc3a9b-ce32-45f2-89dc-94f2c5a830d4")
 	)
-	(label "DISP_ADDR_2"
+	(label "DISP_ADDR2"
 		(at 33.02 27.94 180)
 		(effects
 			(font
@@ -4278,7 +4278,7 @@
 		)
 		(uuid "aa8ef9e1-669f-4c45-a2d4-1c3398642170")
 	)
-	(label "ROM_ADDR_2"
+	(label "ROM_ADDR2"
 		(at 83.82 127 180)
 		(effects
 			(font
@@ -4288,7 +4288,7 @@
 		)
 		(uuid "af5129df-a032-4a93-9e2d-3bbc83760a0c")
 	)
-	(label "ROM_ADDR_5"
+	(label "ROM_ADDR5"
 		(at 151.13 41.91 0)
 		(effects
 			(font
@@ -4298,7 +4298,7 @@
 		)
 		(uuid "b06a3d44-799f-4df1-ad82-375800cca758")
 	)
-	(label "ROM_DATA_8"
+	(label "ROM_DATA8"
 		(at 269.24 29.21 180)
 		(effects
 			(font
@@ -4308,7 +4308,7 @@
 		)
 		(uuid "b0b1b0c7-7294-420a-b58f-75644730f9a4")
 	)
-	(label "DISP_ADDR_0"
+	(label "DISP_ADDR0"
 		(at 33.02 114.3 0)
 		(effects
 			(font
@@ -4318,7 +4318,7 @@
 		)
 		(uuid "b0b3b815-deb6-4a87-a841-f54cf62a885a")
 	)
-	(label "ROM_DATA_1"
+	(label "ROM_DATA1"
 		(at 204.47 31.75 180)
 		(effects
 			(font
@@ -4328,7 +4328,7 @@
 		)
 		(uuid "b12003f6-916f-40a3-a5ff-fc9da77c9a8c")
 	)
-	(label "DISP_ADDR_4"
+	(label "DISP_ADDR4"
 		(at 93.98 114.3 0)
 		(effects
 			(font
@@ -4338,7 +4338,7 @@
 		)
 		(uuid "b1c035bb-1a29-4c04-af37-87709ee3faea")
 	)
-	(label "DISP_ADDR_13"
+	(label "DISP_ADDR13"
 		(at 33.02 55.88 180)
 		(effects
 			(font
@@ -4348,7 +4348,7 @@
 		)
 		(uuid "b21b347e-5f4c-40cf-a468-45c6f6a429ea")
 	)
-	(label "ROM_DATA_7"
+	(label "ROM_DATA7"
 		(at 85.09 40.64 180)
 		(effects
 			(font
@@ -4358,7 +4358,7 @@
 		)
 		(uuid "b9040fd9-0d65-46eb-a671-6bd60bd0332d")
 	)
-	(label "ROM_ADDR_8"
+	(label "ROM_ADDR8"
 		(at 215.9 49.53 0)
 		(effects
 			(font
@@ -4368,7 +4368,7 @@
 		)
 		(uuid "ba710a50-9930-4e8e-b110-b1fb9ee99c6f")
 	)
-	(label "ROM_ADDR_3"
+	(label "ROM_ADDR3"
 		(at 151.13 36.83 0)
 		(effects
 			(font
@@ -4378,7 +4378,7 @@
 		)
 		(uuid "bacfa803-fd51-47ca-800d-68bc2308a674")
 	)
-	(label "PRG_CNT_ADDR_12"
+	(label "PRG_CNT_ADDR12"
 		(at 58.42 53.34 180)
 		(effects
 			(font
@@ -4388,7 +4388,7 @@
 		)
 		(uuid "bb4a2624-43fc-4e1a-9a5e-5f9903f029db")
 	)
-	(label "ROM_DATA_15"
+	(label "ROM_DATA15"
 		(at 85.09 60.96 180)
 		(effects
 			(font
@@ -4398,7 +4398,7 @@
 		)
 		(uuid "c06ff0f0-ce81-43da-a030-b4d0489bb512")
 	)
-	(label "ROM_ADDR_4"
+	(label "ROM_ADDR4"
 		(at 151.13 39.37 0)
 		(effects
 			(font
@@ -4408,7 +4408,7 @@
 		)
 		(uuid "c4f8105b-78c9-4b99-929f-b509eca6b392")
 	)
-	(label "PRG_CNT_ADDR_7"
+	(label "PRG_CNT_ADDR7"
 		(at 58.42 40.64 180)
 		(effects
 			(font
@@ -4418,7 +4418,7 @@
 		)
 		(uuid "cad1e9ae-b210-47d2-bea2-5cf638179631")
 	)
-	(label "PrgCnt_ADDR_9"
+	(label "PRG_CNT_ADDR9"
 		(at 154.94 119.38 0)
 		(effects
 			(font
@@ -4428,7 +4428,7 @@
 		)
 		(uuid "cbc3ed72-863a-4e74-97b0-2ccc5fe7a5b0")
 	)
-	(label "ROM_DATA_4"
+	(label "ROM_DATA4"
 		(at 204.47 39.37 180)
 		(effects
 			(font
@@ -4438,7 +4438,7 @@
 		)
 		(uuid "cbcb967b-803a-486d-9a13-fa24f8f8d37a")
 	)
-	(label "ROM_DATA_14"
+	(label "ROM_DATA14"
 		(at 269.24 44.45 180)
 		(effects
 			(font
@@ -4448,7 +4448,7 @@
 		)
 		(uuid "ceadb8d4-c9c7-470d-a8c8-beb99c2afde0")
 	)
-	(label "ROM_ADDR_11"
+	(label "ROM_ADDR11"
 		(at 151.13 57.15 0)
 		(effects
 			(font
@@ -4458,7 +4458,7 @@
 		)
 		(uuid "cf3b5b8c-2c0c-4057-a8fc-7ad35254766a")
 	)
-	(label "ROM_ADDR_5"
+	(label "ROM_ADDR5"
 		(at 215.9 41.91 0)
 		(effects
 			(font
@@ -4468,7 +4468,7 @@
 		)
 		(uuid "d30f4558-fc07-42d6-ac9c-6db76cc5ebff")
 	)
-	(label "PRG_CNT_ADDR_14"
+	(label "PRG_CNT_ADDR14"
 		(at 58.42 58.42 180)
 		(effects
 			(font
@@ -4478,7 +4478,7 @@
 		)
 		(uuid "d3372c01-08f8-478c-bea8-854f97155cb5")
 	)
-	(label "DISP_ADDR_1"
+	(label "DISP_ADDR1"
 		(at 33.02 121.92 0)
 		(effects
 			(font
@@ -4488,7 +4488,7 @@
 		)
 		(uuid "d34ad1be-b43e-4e6d-b75a-4f4494f1263a")
 	)
-	(label "ROM_ADDR_3"
+	(label "ROM_ADDR3"
 		(at 83.82 134.62 180)
 		(effects
 			(font
@@ -4498,7 +4498,7 @@
 		)
 		(uuid "d57cb1b8-32af-4262-86f6-08c4c1f1ed74")
 	)
-	(label "ROM_ADDR_11"
+	(label "ROM_ADDR11"
 		(at 208.28 134.62 180)
 		(effects
 			(font
@@ -4508,7 +4508,7 @@
 		)
 		(uuid "d9fd11a9-9b25-4d84-b896-feec393c2015")
 	)
-	(label "ROM_DATA_1"
+	(label "ROM_DATA1"
 		(at 85.09 25.4 180)
 		(effects
 			(font
@@ -4518,7 +4518,7 @@
 		)
 		(uuid "e0b2d63c-5e94-4b0a-98b2-23b52acd2895")
 	)
-	(label "DISP_ADDR_3"
+	(label "DISP_ADDR3"
 		(at 33.02 137.16 0)
 		(effects
 			(font
@@ -4528,7 +4528,7 @@
 		)
 		(uuid "e203091b-23b4-4f71-a3ab-bdfdc915ef6b")
 	)
-	(label "ROM_ADDR_13"
+	(label "ROM_ADDR13"
 		(at 151.13 62.23 0)
 		(effects
 			(font
@@ -4538,7 +4538,7 @@
 		)
 		(uuid "e21e4dbd-1b12-4387-8507-f9f462674307")
 	)
-	(label "ROM_ADDR_8"
+	(label "ROM_ADDR8"
 		(at 208.28 111.76 180)
 		(effects
 			(font
@@ -4548,7 +4548,7 @@
 		)
 		(uuid "e23e7a9a-1cd7-4904-8edd-195f2790bec9")
 	)
-	(label "ROM_DATA_10"
+	(label "ROM_DATA10"
 		(at 269.24 34.29 180)
 		(effects
 			(font
@@ -4558,7 +4558,7 @@
 		)
 		(uuid "e455b45b-e7df-4f6c-b58a-58df9ee29ef2")
 	)
-	(label "ROM_ADDR_10"
+	(label "ROM_ADDR10"
 		(at 151.13 54.61 0)
 		(effects
 			(font
@@ -4568,7 +4568,7 @@
 		)
 		(uuid "e4db9d8c-5695-4b72-9a13-5efc872bb585")
 	)
-	(label "PRG_CNT_ADDR_4"
+	(label "PRG_CNT_ADDR4"
 		(at 58.42 33.02 180)
 		(effects
 			(font
@@ -4578,7 +4578,7 @@
 		)
 		(uuid "e5e974ed-9e03-4cc8-8d4a-ceeda447242e")
 	)
-	(label "ROM_ADDR_11"
+	(label "ROM_ADDR11"
 		(at 215.9 57.15 0)
 		(effects
 			(font
@@ -4588,7 +4588,7 @@
 		)
 		(uuid "e88d5f1c-d780-4e34-abd6-c52972a36786")
 	)
-	(label "ROM_DATA_11"
+	(label "ROM_DATA11"
 		(at 269.24 36.83 180)
 		(effects
 			(font
@@ -4598,7 +4598,7 @@
 		)
 		(uuid "e8fa0260-d252-4544-8545-e0a7f098bdb9")
 	)
-	(label "ROM_ADDR_4"
+	(label "ROM_ADDR4"
 		(at 144.78 111.76 180)
 		(effects
 			(font
@@ -4608,7 +4608,7 @@
 		)
 		(uuid "e98629e0-510c-4a8d-b279-676dd30d6587")
 	)
-	(label "ROM_ADDR_2"
+	(label "ROM_ADDR2"
 		(at 215.9 34.29 0)
 		(effects
 			(font
@@ -4618,7 +4618,7 @@
 		)
 		(uuid "ea022196-e6f8-4ccd-93ad-a0a78dddae1a")
 	)
-	(label "ROM_DATA_2"
+	(label "ROM_DATA2"
 		(at 85.09 27.94 180)
 		(effects
 			(font
@@ -4628,7 +4628,7 @@
 		)
 		(uuid "eac9bc6f-94ae-4ed2-a7a7-395a3e4fe115")
 	)
-	(label "ROM_ADDR_12"
+	(label "ROM_ADDR12"
 		(at 151.13 59.69 0)
 		(effects
 			(font
@@ -4638,7 +4638,7 @@
 		)
 		(uuid "eb25dd37-7236-475c-af64-b7010ed60788")
 	)
-	(label "DISP_ADDR_11"
+	(label "DISP_ADDR11"
 		(at 33.02 50.8 180)
 		(effects
 			(font
@@ -4648,7 +4648,7 @@
 		)
 		(uuid "ebbf1b28-dcbc-436d-bc7d-3b5a4be61dd7")
 	)
-	(label "ROM_ADDR_13"
+	(label "ROM_ADDR13"
 		(at 215.9 62.23 0)
 		(effects
 			(font
@@ -4658,7 +4658,7 @@
 		)
 		(uuid "ebccd326-4178-4fb3-85f1-23c976427d15")
 	)
-	(label "ROM_DATA_12"
+	(label "ROM_DATA12"
 		(at 85.09 53.34 180)
 		(effects
 			(font
@@ -4668,7 +4668,7 @@
 		)
 		(uuid "f33dad90-6e01-4474-96a4-678fe5e4cff4")
 	)
-	(label "DISP_ADDR_7"
+	(label "DISP_ADDR7"
 		(at 33.02 40.64 180)
 		(effects
 			(font
@@ -4678,7 +4678,7 @@
 		)
 		(uuid "f3fbd7d5-ad3e-41ff-9355-3f9223480425")
 	)
-	(label "PrgCnt_ADDR_4"
+	(label "PRG_CNT_ADDR4"
 		(at 91.44 111.76 0)
 		(effects
 			(font
@@ -4688,7 +4688,7 @@
 		)
 		(uuid "f732725b-453f-4edf-befe-472763cb976d")
 	)
-	(label "PRG_CNT_ADDR_1"
+	(label "PRG_CNT_ADDR1"
 		(at 58.42 25.4 180)
 		(effects
 			(font
@@ -4698,7 +4698,7 @@
 		)
 		(uuid "fa4f1325-c2d3-40a6-a1c3-44ec7cc9cb3c")
 	)
-	(label "ROM_DATA_9"
+	(label "ROM_DATA9"
 		(at 269.24 31.75 180)
 		(effects
 			(font
@@ -4708,7 +4708,7 @@
 		)
 		(uuid "fc427b03-17de-4abd-b64a-fac7f7596425")
 	)
-	(label "PrgCnt_ADDR_0"
+	(label "PRG_CNT_ADDR0"
 		(at 30.48 111.76 0)
 		(effects
 			(font
@@ -4718,7 +4718,7 @@
 		)
 		(uuid "fe9a0ced-8eab-458d-a1c1-17e27d797379")
 	)
-	(label "PRG_CNT_ADDR_6"
+	(label "PRG_CNT_ADDR6"
 		(at 58.42 38.1 180)
 		(effects
 			(font
@@ -4728,7 +4728,7 @@
 		)
 		(uuid "ff2a966e-220a-449d-9efb-e77ab422165a")
 	)
-	(label "DISP_ADDR_4"
+	(label "DISP_ADDR4"
 		(at 33.02 33.02 180)
 		(effects
 			(font

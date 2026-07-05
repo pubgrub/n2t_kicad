@@ -536,7 +536,7 @@
       "method": 0,
       "sort_order": 0
     },
-    "bom_export_filename": "${PROJECTNAME}.csv",
+    "bom_export_filename": "",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",
@@ -555,7 +555,7 @@
           "group_by": false,
           "label": "Reference",
           "name": "Reference",
-          "show": true
+          "show": false
         },
         {
           "group_by": false,
@@ -573,31 +573,31 @@
           "group_by": true,
           "label": "DNP",
           "name": "${DNP}",
-          "show": true
+          "show": false
         },
         {
           "group_by": true,
           "label": "Exclude from BOM",
           "name": "${EXCLUDE_FROM_BOM}",
-          "show": true
+          "show": false
         },
         {
           "group_by": true,
           "label": "Exclude from Board",
           "name": "${EXCLUDE_FROM_BOARD}",
-          "show": true
+          "show": false
         },
         {
           "group_by": true,
           "label": "Footprint",
           "name": "Footprint",
-          "show": true
+          "show": false
         },
         {
           "group_by": false,
           "label": "Datasheet",
           "name": "Datasheet",
-          "show": true
+          "show": false
         },
         {
           "group_by": false,
@@ -619,7 +619,14 @@
       "sort_asc": true,
       "sort_field": "Reference"
     },
-    "bus_aliases": {},
+    "bus_aliases": {
+      "RAM_CTRL": [
+        "RAM_CS",
+        "RAM_OE",
+        "RAM_WE",
+        "RAM_SELECT"
+      ]
+    },
     "connection_grid_size": 50.0,
     "drawing": {
       "dashed_lines_dash_length_ratio": 12.0,
@@ -660,7 +667,7 @@
         "uuid": "b0b0cf2c-9e20-4f48-87df-06e6bc362a37"
       }
     ],
-    "used_designators": "#PWR29,#PWR31,#PWR33,#PWR35,#PWR52-57,U7-10",
+    "used_designators": "PCF8584_3-4,NT1-15,#PWR91-101,U16-19",
     "variants": []
   },
   "sheets": [
@@ -703,6 +710,14 @@
     [
       "bdffe4fa-6e8b-4232-896a-c3a30be9dccd",
       "Address Builder"
+    ],
+    [
+      "3a0b620e-5ea7-41c5-8c39-f199d4d4bdff",
+      "Pico_Display_Test"
+    ],
+    [
+      "12bf17cc-46a8-4215-80f0-d708d2557007",
+      "Data Select"
     ]
   ],
   "text_variables": {},
